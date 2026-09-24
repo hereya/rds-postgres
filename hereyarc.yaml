@@ -1,0 +1,9 @@
+name: hereya/rds-postgres
+version: 0.1.0
+description: "No-op locally; deploys a single-instance RDS PostgreSQL (hereya/aws-rds-postgres) in production"
+visibility: public
+iac: terraform
+infra: local
+onDeploy:
+  pkg: hereya/aws-rds-postgres
+  version: "0.1.0"
